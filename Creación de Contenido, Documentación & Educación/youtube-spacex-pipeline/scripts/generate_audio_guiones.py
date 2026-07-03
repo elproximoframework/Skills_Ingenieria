@@ -2,6 +2,26 @@ import os
 import glob
 import sys
 
+def load_env():
+    # Intenta buscar y cargar el archivo .env en directorios superiores
+    current_dir = os.path.dirname(os.path.abspath(__file__))
+    for _ in range(5):  # Busca hasta 5 niveles hacia arriba
+        env_path = os.path.join(current_dir, ".env")
+        if os.path.exists(env_path):
+            with open(env_path, "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if line and not line.startswith("#") and "=" in line:
+                        key, val = line.split("=", 1)
+                        os.environ[key.strip()] = val.strip()
+            break
+        parent_dir = os.path.dirname(current_dir)
+        if parent_dir == current_dir:
+            break
+        current_dir = parent_dir
+
+load_env()
+
 # Configuración — se reemplaza al copiar el script al directorio del usuario
 API_KEY = os.getenv("ELEVENLABS_API_KEY", "YOUR_API_KEY")
 VOICE_ID = "TX3LPaxmHKxFdv7VOQHJ"
