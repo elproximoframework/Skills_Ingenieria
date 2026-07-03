@@ -1,6 +1,6 @@
 # Directorio de Skills de Ingeniería
 
-**¡Bienvenido a la carpeta de skills de ingeniería!** Aquí residen más de **337 skills** especializadas diseñadas para enseñar a los asistentes de Inteligencia Artificial a realizar tareas específicas en campos como el desarrollo de software, la electrónica, el diseño de producto, la analítica de datos, y más.
+**¡Bienvenido a la carpeta de skills de ingeniería!** Aquí residen más de **384 skills** especializadas diseñadas para enseñar a los asistentes de Inteligencia Artificial a realizar tareas específicas en campos como el desarrollo de software, la electrónica, el diseño de producto, la analítica de datos, y más.
 
 ---
 
@@ -52,7 +52,7 @@ El asistente cargará las instrucciones y directrices contenidas en el `SKILL.md
 
 ## Categorías y Skills Disponibles
 
-Actualmente disponemos de **337 skills** clasificadas en **16 categorías**. A continuación se detallan todas las herramientas organizadas por su carpeta contenedora:
+Actualmente disponemos de **384 skills** clasificadas en **16 categorías**. A continuación se detallan todas las herramientas organizadas por su carpeta contenedora:
 
 ### 1. Automatización de Herramientas & Integraciones (ComposioMCP)
 Automatización programática de plataformas y flujos de trabajo de terceros utilizando Model Context Protocol (MCP) a través de Composio.
