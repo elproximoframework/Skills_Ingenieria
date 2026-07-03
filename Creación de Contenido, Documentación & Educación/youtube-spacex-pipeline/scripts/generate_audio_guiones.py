@@ -3,7 +3,7 @@ import glob
 import sys
 
 # Configuración — se reemplaza al copiar el script al directorio del usuario
-API_KEY = "sk_242a7d64dc6a79ac76866dd277748673a3080326f22d1c3c"
+API_KEY = os.getenv("ELEVENLABS_API_KEY", "YOUR_API_KEY")
 VOICE_ID = "TX3LPaxmHKxFdv7VOQHJ"
 MODEL_ID = "eleven_v3"
 
