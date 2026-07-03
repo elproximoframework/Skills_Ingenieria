@@ -8,20 +8,6 @@ import re
 from typing import Dict, List, Tuple, Set
 from collections import Counter, defaultdict
 import json
-from pathlib import Path
-
-
-def safe_user_path(path_value, base_dir="."):
-    """Resolve a CLI path under the current workspace."""
-    if base_dir != ".":
-        raise ValueError("Custom base directories are not supported for CLI paths")
-    base_path = Path.cwd().resolve()
-    resolved_path = Path(path_value).expanduser().resolve()
-    try:
-        resolved_path.relative_to(base_path)
-    except ValueError as exc:
-        raise ValueError(f"Path escapes allowed directory: {path_value}") from exc
-    return resolved_path
 
 class InterviewAnalyzer:
     """Analyze customer interviews for insights and patterns"""
@@ -426,8 +412,22 @@ def format_single_interview(analysis: Dict) -> str:
 
 def main():
     import sys
-    
-    if len(sys.argv) < 2:
+    import argparse
+
+    parser = argparse.ArgumentParser(
+        description="Customer Interview Analyzer - Extracts insights, patterns, and opportunities from user interviews"
+    )
+    parser.add_argument(
+        "file", nargs="?", default=None,
+        help="Interview transcript text file to analyze"
+    )
+    parser.add_argument(
+        "--json", action="store_true",
+        help="Output results as JSON"
+    )
+    args = parser.parse_args()
+
+    if not args.file:
         print("Usage: python customer_interview_analyzer.py <interview_file.txt>")
         print("\nThis tool analyzes customer interview transcripts to extract:")
         print("  - Pain points and frustrations")
@@ -436,17 +436,14 @@ def main():
         print("  - Sentiment analysis")
         print("  - Key themes and quotes")
         sys.exit(1)
-    
-    # Read interview transcript
-    with safe_user_path(sys.argv[1]).open('r') as f:
+
+    with open(args.file, 'r') as f:
         interview_text = f.read()
-    
-    # Analyze
+
     analyzer = InterviewAnalyzer()
     analysis = analyzer.analyze_interview(interview_text)
-    
-    # Output
-    if len(sys.argv) > 2 and sys.argv[2] == 'json':
+
+    if args.json:
         print(json.dumps(analysis, indent=2))
     else:
         print(format_single_interview(analysis))

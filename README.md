@@ -1,6 +1,6 @@
 # Directorio de Skills de Ingeniería
 
-**¡Bienvenido a la carpeta de skills de ingeniería!** Aquí residen más de 145 skills especializadas diseñadas para enseñar a los asistentes de Inteligencia Artificial a realizar tareas específicas en campos como el desarrollo de software, la electrónica, el diseño de producto, la analítica de datos, y más.
+**¡Bienvenido a la carpeta de skills de ingeniería!** Aquí residen más de **206 skills** especializadas diseñadas para enseñar a los asistentes de Inteligencia Artificial a realizar tareas específicas en campos como el desarrollo de software, la electrónica, el diseño de producto, la analítica de datos, y más.
 
 ---
 
@@ -52,7 +52,7 @@ El asistente cargará las instrucciones y directrices contenidas en el `SKILL.md
 
 ## Categorías y Skills Disponibles
 
-Actualmente disponemos de **145 skills** clasificadas en 14 categorías. A continuación se detallan todas las herramientas organizadas por su carpeta contenedora:
+Actualmente disponemos de **206 skills** clasificadas en **16 categorías**. A continuación se detallan todas las herramientas organizadas por su carpeta contenedora:
 
 ### 1. Automatización de Herramientas & Integraciones (ComposioMCP)
 Automatización programática de plataformas y flujos de trabajo de terceros utilizando Model Context Protocol (MCP) a través de Composio.
@@ -272,6 +272,34 @@ Personas simuladas con alta fidelidad para brainstorming y entrevistas simuladas
 
 ### 14. Sin Categoría  Otros
 - **`@social-content`**: Generación, curación y optimización de contenido adaptado para redes profesionales (LinkedIn, Twitter/X).
+
+### 15. Normativas, Calidad (QM/QA) & Seguridad (Compliance)
+Cumplimiento normativo, seguridad de la información, auditorías y certificaciones de calidad (ISO, FDA, CAPA, SOC2, GDPR).
+
+- **`@ai-act-readiness`**: Preparación para cumplir con la regulación del AI Act de la Unión Europea.
+- **`@capa-officer`**: Gestión sistemática de acciones correctivas y preventivas (CAPA) en ingeniería y desarrollo.
+- **`@fda-consultant-specialist`**: Asesoría y preparación para cumplir con los estándares de la FDA en productos de salud y software.
+- **`@fda-qsr-audit-prep`**: Preparación detallada de auditorías bajo la regulación FDA QSR.
+- **`@gdpr-audit-prep` / `@gdpr-dsgvo-expert`**: Cumplimiento del Reglamento General de Protección de Datos (GDPR/DSGVO).
+- **`@iso13485-audit-prep` / `@quality-manager-qms-iso13485`**: Gestión de calidad y auditorías para dispositivos médicos según ISO 13485.
+- **`@iso27001-audit-prep` / `@information-security-manager-iso27001`**: Auditoría e implementación de sistemas de seguridad de la información ISO 27001.
+- **`@iso42001-specialist`**: Especialista en la norma ISO 42001 para sistemas de gestión de Inteligencia Artificial.
+- **`@isms-audit-expert`**: Experto en auditoría de Sistemas de Gestión de Seguridad de la Información (ISMS).
+- **`@mdr-745-specialist`**: Cumplimiento del Reglamento de Dispositivos Médicos (MDR 2017/745) de la UE.
+- **`@qms-audit-expert`**: Auditoría de Sistemas de Gestión de Calidad (QMS).
+- **`@quality-documentation-manager`**: Control, estructuración y auditoría de documentación de calidad en ingeniería.
+- **`@quality-manager-qmr`**: Rol de representante de la dirección en sistemas de gestión de calidad (QMR).
+- **`@risk-management-specialist`**: Identificación y mitigación de riesgos técnicos y operativos en proyectos.
+- **`@soc2-audit-prep` / `@soc2-compliance`**: Preparación técnica y organizativa para auditorías de cumplimiento SOC2.
+
+### 16. Investigación, Desarrollo (R&D) & Patentes
+Revisión bibliográfica, redacción académica, gestión de subvenciones y propiedad intelectual.
+
+- **`@clinical-research`**: Diseño de protocolos, recopilación y análisis de datos en investigación clínica.
+- **`@grants`**: Identificación, redacción de propuestas y gestión de subvenciones para proyectos de I+D.
+- **`@litreview`**: Análisis metodológico y revisión de literatura científica en papers académicos.
+- **`@patent`**: Análisis de patentes, viabilidad técnica, redacción de solicitudes e investigación de propiedad intelectual.
+- **`@product-research`**: Investigación y benchmarking técnico profundo para el diseño y mejora de productos.
 
 ---
 
